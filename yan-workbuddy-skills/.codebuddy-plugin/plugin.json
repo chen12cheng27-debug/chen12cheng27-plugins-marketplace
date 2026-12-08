@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "yan-workbuddy-skills",
+  "version": "1.0.0",
+  "description": "阿琰的个人 WorkBuddy 技能集合，包含 AI 高效使用月度精选等技能。",
+  "author": {
+    "name": "阿琰"
+  },
+  "keywords": ["AI", "productivity", "skills", "中文", "技能集合"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "阿琰的 WorkBuddy 技能集",
+          "en": "Yan's WorkBuddy Skills"
+        },
+        "description": {
+          "zh": "阿琰的个人 WorkBuddy 技能集合，当前包含「AI 高效使用月度精选」（每月筛选上月新出现的 AI 高效使用内容 Top 1，中英双语动态表单 + 内容概述）。",
+          "en": "A personal WorkBuddy skill collection by Yan, currently including AI Productivity Monthly Digest (monthly Top 1 of newly published AI-effectiveness content, with bilingual dynamic trackers and summaries)."
+        }
+      }
+    }
+  }
+}

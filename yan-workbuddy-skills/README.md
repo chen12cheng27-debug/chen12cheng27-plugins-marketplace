@@ -29,14 +29,14 @@ A WorkBuddy plugin that produces a deduplicated monthly digest of the best newly
 从市场安装 / Install from the marketplace:
 
 ```
-/plugin install ai-productivity-monthly-digest@workbuddy-plugins-local
+/plugin install yan-workbuddy-skills@workbuddy-plugins-local
 ```
 
 若从 GitHub 源码安装，先添加市场再安装 / From source:
 
 ```
-/plugin marketplace add <owner>/ai-productivity-monthly-digest
-/plugin install ai-productivity-monthly-digest@<marketplace-name>
+/plugin marketplace add <owner>/chen12cheng27-plugins-marketplace
+/plugin install yan-workbuddy-skills@chen12cheng27-plugins-marketplace
 ```
 
 ## 依赖 / Requirements
