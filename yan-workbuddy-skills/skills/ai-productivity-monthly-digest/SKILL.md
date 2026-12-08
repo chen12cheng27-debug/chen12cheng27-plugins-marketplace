@@ -27,6 +27,16 @@ Use this skill when a user asks to:
 4. **Paired dynamic spreadsheets.** Chinese and English workbooks have identical months, dates, scores, and links; titles and summaries differ by language only. Rows are ordered by month ascending. Total score and overall rank are formula columns; never hard-code them.
 5. **Fixed deliverable set.** Each push contains (a) the two updated spreadsheets, (b) a standalone Chinese Top 1 summary paragraph, and (c) a standalone English Top 1 summary paragraph. The summaries must not exist only inside the spreadsheets.
 
+## Why these rules
+
+These are not formatting preferences. Each rule prevents a specific failure that would make the digest useless.
+
+1. **Monthly-new only** — a "Top 1" that is really the all-time leader tells the reader nothing about this month, and lets one famous old talk occupy the slot forever. The digest exists to answer "what changed this month", so eligibility is tied to first publication date, not cumulative score.
+2. **Strict de-duplication** — a monthly push that repeats last month's item destroys trust immediately. The ledger is checked before selection and appended after delivery, so the same title or URL can never be pushed twice.
+3. **Four scoring dimensions** — popularity alone rewards marketing budget, not substance. Discussion heat, professional rating, sharing/spread and influence capture different signals. Using all four, and re-scoring every row rather than freezing old scores, keeps rankings comparable across months.
+4. **Paired dynamic spreadsheets** — one language per workbook keeps titles and summaries honest; identical months, dates, scores and links keep the two tables auditable. Formula columns recalculate ranks after re-scoring, so a hand-edited rank can never go stale.
+5. **Fixed deliverable set** — the spreadsheets are the record, but the two standalone paragraphs are what a reader actually consumes. Putting the summary only inside a cell forces the reader to open a workbook; delivering it as text makes the digest usable on its own.
+
 ## Workflow
 
 ### Step 1: Establish paths
@@ -78,6 +88,27 @@ Present both workbooks, then output the three required parts in this order:
 3. **Top 1 Summary (English)** — one standalone paragraph.
 
 State explicitly that the Top 1 is the leader among newly published content of that month, not the cumulative leader, and that no previously pushed item was reused.
+
+## When NOT to use
+
+Do not use this skill when the request is:
+
+- **A cumulative or all-time ranking.** This skill only considers content first published in the previous calendar month. If the user asks for "the most influential AI talk ever" or "top AI content of 2025", say so and stop instead of substituting a monthly winner.
+- **A single how-to question.** "How do I use X to do Y" is a tutorial question, not a ranking task. Answer it directly.
+- **A different topic.** This skill tracks content about using AI effectively. AI news, funding rounds, model releases and general tech headlines are out of scope.
+- **A single-language deliverable.** The skill always produces paired Chinese and English workbooks plus two standalone summaries. If the user wants only one language, answer directly instead of running the full workflow.
+- **A one-off report.** This skill maintains a ledger across months. For a one-time research request, skip the ledger and the master data file.
+- **A review of an existing tracker with a different scoring rule.** Do not overwrite someone else's ranking system with this one.
+
+## Known failure modes
+
+- **Old content resurfaces as new.** A 2024 talk gets re-uploaded, translated or recirculated and looks like this month's content. Verify the original publication date and canonical link; "trending now" is not evidence of first publication.
+- **De-duplication misses translated or retitled versions.** The ledger stores one title and URL. The same session under a different headline or language can slip through. Check both fields and treat translations of the same source as one item.
+- **Scores drift toward 5.** Without anchors, every candidate scores 4–5 and ranking loses meaning. Apply the rubric's 1–5 anchors and record the evidence for each score.
+- **Re-scoring silently changes fixed fields.** While updating scores, month, date, title, summary and URL must stay stable. Only the four scores and the formula-driven rank may change.
+- **Rows appended directly to the workbooks.** A hand-added row breaks the formula columns and the pairing with the master file. Always edit `ai-top1-data.json` and rerun `scripts/create_trackers.py`.
+- **The two workbooks drift apart.** One gets a new row but the other does not, or a summary exists only inside a spreadsheet. Regenerate both from the master file and deliver two standalone paragraphs.
+- **No qualifying item this month.** If no candidate meets the rules, say so explicitly. Do not lower the bar to fill the slot.
 
 ## Resources
 
