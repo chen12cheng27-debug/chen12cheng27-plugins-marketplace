@@ -1,0 +1,25 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ai-productivity-monthly-digest",
+  "version": "1.0.0",
+  "description": "每月筛选上月新出现的 AI 高效使用方法 Top 1，维护中英双语动态追踪表并推送概述。",
+  "author": {
+    "name": "阿琰"
+  },
+  "keywords": ["AI", "productivity", "monthly", "digest", "中文", "Top1"],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "AI 高效使用月度精选",
+          "en": "AI Productivity Monthly Digest"
+        },
+        "description": {
+          "zh": "每月回顾上月新发布的 AI 高效使用内容，四维评分选出 Top 1，自动维护中英双语动态追踪表，并推送中英文内容概述。严格去重、不覆盖历史月份。",
+          "en": "Each month, reviews newly published AI-effectiveness content, scores it on four dimensions to pick the Top 1, maintains paired Chinese/English dynamic trackers, and delivers bilingual summaries. Strictly deduplicated; never overwrites earlier months."
+        }
+      }
+    }
+  }
+}

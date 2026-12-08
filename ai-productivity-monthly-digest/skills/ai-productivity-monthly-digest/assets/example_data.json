@@ -1,0 +1,30 @@
+[
+  {
+    "month": "2026-04",
+    "title_cn": "完整工作流：AI 编码如何做到可控、可反馈、可审查",
+    "title_en": "Full Walkthrough: Workflow for AI Coding",
+    "speaker": "Matt Pocock / AI Engineer",
+    "date": "2026-04-24",
+    "discussion": 5,
+    "professional": 5,
+    "spread": 5,
+    "influence": 4,
+    "summary_cn": "先让 Agent 反问澄清需求，写 PRD，再拆成可独立验证的垂直切片交给夜班 Agent 用 TDD 实现；人保留 QA、评审与架构所有权。",
+    "summary_en": "Have the agent interview you first, write a PRD, then split it into independently verifiable vertical slices for a night-shift agent to implement with TDD. Humans retain QA, review, and architecture ownership.",
+    "url": "https://www.youtube.com/watch?v=-QFHIoCo-Ko"
+  },
+  {
+    "month": "2026-11",
+    "title_cn": "Instagram 负责人揭示顶尖 1% 如何用 AI",
+    "title_en": "Head of Instagram Reveals How the Top 1% Actually Work With AI",
+    "speaker": "Adam Mosseri / Silicon Valley Girl",
+    "date": "2026-11-17",
+    "discussion": 5,
+    "professional": 4,
+    "spread": 4,
+    "influence": 5,
+    "summary_cn": "开箱即用的模型只是互联网平均水平；真正提效来自反馈闭环——把草稿与定稿逐日比对，让 AI 自我修正。",
+    "summary_en": "Out-of-the-box models are the internet average; real gains come from feedback loops that compare drafts with final edits so the AI self-corrects.",
+    "url": "https://www.youtube.com/watch?v=CN8c1edTCew"
+  }
+]

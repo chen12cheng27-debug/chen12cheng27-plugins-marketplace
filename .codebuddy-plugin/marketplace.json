@@ -1,0 +1,21 @@
+{
+  "name": "ai-productivity-monthly-digest",
+  "owner": {
+    "name": "阿琰"
+  },
+  "description": "每月筛选上月新出现的 AI 高效使用方法 Top 1，四维评分、中英双语动态追踪表、严格去重的内容精选插件。",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "ai-productivity-monthly-digest",
+      "source": "./ai-productivity-monthly-digest",
+      "description": "每月 AI 高效使用内容 Top 1 精选：四维评分 + 中英双语动态表单 + 去重推送。",
+      "version": "1.0.0",
+      "author": {
+        "name": "阿琰"
+      },
+      "keywords": ["AI", "productivity", "monthly", "digest", "中文", "Top1"],
+      "category": "productivity"
+    }
+  ]
+}
