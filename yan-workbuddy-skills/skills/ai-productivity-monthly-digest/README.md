@@ -20,7 +20,7 @@ Each month it:
 No plugin packaging is needed — a WorkBuddy skill is just a folder.
 
 ```bash
-git clone <your-repo-url> ~/.workbuddy/skills/ai-productivity-monthly-digest
+git clone <https://github.com/chen12cheng27-debug/chen12cheng27-plugins-marketplace/blob/main/yan-workbuddy-skills/skills/ai-productivity-monthly-digest/SKILL.md> ~/.workbuddy/skills/ai-productivity-monthly-digest
 ```
 
 Or copy this folder into `~/.workbuddy/skills/` manually. On Windows the path is `C:\Users\<you>\.workbuddy\skills\`.
@@ -71,4 +71,4 @@ The deduplication ledger lives at `<workspace>/.workbuddy/ai-top1-ledger.md`. Re
 
 ## License
 
-MIT — add your preferred license here before publishing.
+MIT. See [LICENSE](https://github.com/chen12cheng27-debug/chen12cheng27-plugins-marketplace/blob/main/LICENSE).
