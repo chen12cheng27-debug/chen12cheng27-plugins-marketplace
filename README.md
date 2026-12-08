@@ -1,15 +1,17 @@
-# AI Productivity Monthly Digest — 插件市场仓库
+# chen12cheng27-plugins-marketplace — 个人插件市场
 
-一个 WorkBuddy 插件市场仓库，包含插件 `ai-productivity-monthly-digest`：每月筛选上月新出现的 AI 高效使用方法 Top 1，四维评分，维护中英双语动态追踪表，并推送中英文内容概述。
+一个 WorkBuddy 个人插件市场仓库。当前包含插件 `ai-productivity-monthly-digest`：每月筛选上月新出现的 AI 高效使用方法 Top 1，四维评分，维护中英双语动态追踪表，并推送中英文内容概述。
+
+以后新增插件时，在本仓库加一个插件目录，并在 `.codebuddy-plugin/marketplace.json` 的 `plugins[]` 里加一条记录即可，无需新建仓库。
 
 ## 安装
 
 ```bash
 # 1. 添加本仓库为插件市场
-/plugin marketplace add <owner>/ai-productivity-monthly-digest-marketplace
+/plugin marketplace add chen12cheng27-debug/chen12cheng27-plugins-marketplace
 
 # 2. 安装插件
-/plugin install ai-productivity-monthly-digest@ai-productivity-monthly-digest-marketplace
+/plugin install ai-productivity-monthly-digest@chen12cheng27-plugins-marketplace
 ```
 
 添加后可用 `/plugin` 的 Discover 标签浏览，`/reload-plugins` 重载。
